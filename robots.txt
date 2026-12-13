@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://botboy45ak-cell.github.io/air-fryer-site/sitemap.xml
